@@ -148,6 +148,12 @@
     ]
   },
   {
+    "name": "legacy_keywords",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Keywords for this topic as plain strings, in the format used before keywords became objects. Example: [\"Citation Analysis\", \"Bibliometrics\"]"
+  },
+  {
     "name": "siblings",
     "type": "RECORD",
     "mode": "REPEATED",
